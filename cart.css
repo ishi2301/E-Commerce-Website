@@ -1,0 +1,52 @@
+body{
+    margin:0;
+    padding:20px;
+    font-family:Arial, sans-serif;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+#container{
+    display:flex;
+    gap:30px;
+}
+
+#cartItems{
+    width:70%;
+}
+
+#summary{
+    width:30%;
+    border:2px solid black;
+    padding:20px;
+    height:200px;
+}
+
+.card{
+    display:flex;
+    gap:20px;
+    border:1px solid gray;
+    padding:15px;
+    margin-bottom:20px;
+}
+
+.card img{
+    width:150px;
+    height:150px;
+    object-fit:contain;
+}
+
+.card h2{
+    margin-top:0;
+}
+
+button{
+    background:red;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
